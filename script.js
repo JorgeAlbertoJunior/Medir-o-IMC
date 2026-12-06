@@ -9,9 +9,9 @@ e.preventDefault();
 
 //console.log ('Função acionada')
 
-let peso = document.getElementById('peso').value;
-let altura = document.getElementById('altura').value;
-let resposta =  document.getElementById('resposta');
+let peso =  Number (document.getElementById)('peso').value;
+let altura = Number(document.getElementById)('altura').value;
+let resposta = Number( document.getElementById)('resposta');
 
 
 
